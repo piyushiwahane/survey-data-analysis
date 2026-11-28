@@ -1,6 +1,18 @@
 # survey-data-analysis
 Analysis of an IT infrastructure satisfaction survey in educational institutions
+## Charts
 
+### Overall satisfaction
+![Satisfaction](satisfaction.png)
+
+### Internet speed
+![Internet speed](internet-speed.png)
+
+### Areas needing improvement
+![Improvement areas](improvement-areas.png)
+
+### Technical problems
+![Technical problems](technical-problems.png)
 ## Key Findings (15 respondents)
 - 73% rated internet speed as Fast or Very Fast; none rated it Slow
 - 73% are satisfied with their institution's IT infrastructure; none said No
